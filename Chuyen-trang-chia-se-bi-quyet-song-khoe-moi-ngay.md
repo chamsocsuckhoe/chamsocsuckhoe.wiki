@@ -16,6 +16,8 @@ Nội dung vô cùng phong phú, thiết thực được sắp xếp và bố c�
 
 Đây là trang cộng đồng được xây dựng và duy trì bởi đóng góp về vật chất và  công sức của rất nhiều Bác sĩ - chuyên gia - dược sĩ đến từ nhiều khoa, bệnh viện khác nhau nhưng cùng chung tâm huyết giúp đỡ bệnh nhân khắp mọi miền đất nước Việt. Từng bài viết là các dấu hiệu, tác hại của mỗi loại bệnh và cách thức để phòng và thoát khỏi các căn bệnh đó một cách tốt nhất.
 
+Xem thêm: [Tổng hợp tin tức hữu ích về sức khỏe và đời sống](http://chamsocsuckhoecongdong.over-blog.com/tong-hop-tin-tuc-huu-ich-ve-suc-khoe-va-doi-song)
+
 ![](https://i.imgur.com/uU7llgY.jpg)
 
 Mỗi ngày chúng tôi sẽ cập nhật thông tin từ các nguồn khác nhau, lọc và kiểm định và tham khảo ý kiến từ đội ngũ chuyên môn của mình, sau đó đăng tải và gửi đến quý bạn đọc đã đăng ký theo dõi.
@@ -30,6 +32,8 @@ Bất cứ khi nào độc giả muốn và có thông tin muốn chia sẻ cho 
 Quý bạn đọc cũng cố gắng để lại ý kiến bình luận và chia sẻ các bài viết hay từ chuyên trang chăm sóc sức khỏe nhằm tạo sức lan tỏa đến cộng đồng cũng là cách giúp trang ngày càng phát triển, giúp nhiều người hơn tiếp cận các kiến thức quan trọng được cập nhật mỗi ngày.
 
 ![](https://i.imgur.com/RT3fPlJ.jpg)
+
+Tham khảo: [Chuyên trang tin tức chăm sóc sức khỏe vì cộng đồng](https://chuyentrangchamsocsuckhoe.blogspot.com/2018/12/chuyen-trang-tin-tuc-cham-soc-suc-khoe.html)
 
 **Vậy chamsocsuckhoe.info mang trong mình sức mệnh gì?**
 
