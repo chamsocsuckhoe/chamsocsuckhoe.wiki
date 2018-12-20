@@ -70,7 +70,7 @@ Vitamin C cải thiện lưu thông máu, ngăn ngừa sự pha loãng của mao
 
 Vitamin P làm giảm nồng độ chất béo và cholesterol trong máu, cải thiện tính linh hoạt của mao mạch, cải thiện lưu thông máu, giúp lưu thông, máu. Điều này giúp hạn chế nguy cơ biến chứng tiểu đường.
 
-Tham khảo về [Chuyên trang tin tức chăm sóc sức khỏe vì cộng đồng](https://chuyentrangchamsocsuckhoe.blogspot.com/2018/12/chuyen-trang-tin-tuc-cham-soc-suc-khoe.html)
+Tham khảo về [Triệu chứng của bệnh tiểu đường cần phải nắm rõ](https://chuyentrangchamsocsuckhoe.blogspot.com/2018/12/trieu-chung-cua-benh-tieu-uong-can-phai.html)
 
 **Ngăn ngừa huyết áp cao, lipid**
 
