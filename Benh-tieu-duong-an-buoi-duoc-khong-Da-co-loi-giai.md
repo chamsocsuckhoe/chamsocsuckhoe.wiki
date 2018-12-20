@@ -4,6 +4,8 @@ Bưởi là một loại trái cây có chứa lượng vitamin A và vitamin C.
 
 Bưởi không chỉ dễ ăn, còn có vị ngọt thanh nhiệt và chứa nhiều thành phần rất có lợi cho sức khỏe con người. Bưởi cũng giúp bạn có được làn da đẹp để nuôi dưỡng cơ thể, phòng ngừa và điều trị một số bệnh như cao huyết áp, đau bụng, tiểu đường...
 
+Xem thêm: [Chuyên trang chia sẻ bí quyết sống khỏe mỗi ngày](https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Chuyen-trang-chia-se-bi-quyet-song-khoe-moi-ngay)
+
 ![](https://i.imgur.com/3alzsZH.jpg)
 
 **Khoa học đã chứng minh**
@@ -27,6 +29,8 @@ Các chuyên gia cũng khuyên bạn nên ăn bưởi thường xuyên để gi�
 Bệnh nhân tiểu đường cũng nên được khuyến khích sử dụng ba phần bưởi mỗi ngày, tương đương bằng một quả bưởi nhỏ, để cải thiện tình trạng của bệnh.
 
 Nước ép bưởi cũng được nhiều người sử dụng để điều trị bệnh tiểu đường. Hiệu quả sẽ tăng lên nếu bạn ăn cả bã của múi bưởi. Liều dùng tùy người, trung bình 2-4 múi mỗi ngày. 
+
+Tìm hiểu [Trang thông tin về sức khỏe](https://chamsocsuckhoe.info/category/suc-khoe/benh-tieu-duong/)
 
 Ăn kiêng nên ăn bưởi thường xuyên vì bưởi có thể đốt cháy chất béo và cholesterol dư thừa.
 
@@ -65,6 +69,8 @@ Ngoài ra, hai loại vitamin C và P trong bưởi rất hiệu quả trong vi�
 Vitamin C cải thiện lưu thông máu, ngăn ngừa sự pha loãng của mao mạch và làm giảm mức cholesterol trong máu.
 
 Vitamin P làm giảm nồng độ chất béo và cholesterol trong máu, cải thiện tính linh hoạt của mao mạch, cải thiện lưu thông máu, giúp lưu thông, máu. Điều này giúp hạn chế nguy cơ biến chứng tiểu đường.
+
+Tham khảo về [Chuyên trang tin tức chăm sóc sức khỏe vì cộng đồng](https://chuyentrangchamsocsuckhoe.blogspot.com/2018/12/chuyen-trang-tin-tuc-cham-soc-suc-khoe.html)
 
 **Ngăn ngừa huyết áp cao, lipid**
 
