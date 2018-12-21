@@ -54,6 +54,8 @@ Theo các phát hiện khoa học, ăn bưởi có thể giúp hỗ trợ điề
 
 Ngoài ra, nước ép bưởi chứa rất nhiều hoạt chất với các thành phần như insulin. Vì vậy, nó có tác dụng hạ đường huyết cho những người mắc bệnh tiểu đường.
 
+Xem thêm: [Chữa bệnh tiểu đường bằng đậu đen xanh lòng? Tại sao không?](http://chamsocsuckhoecongdong.over-blog.com/2018/12/chua-benh-tieu-duong-bang-dau-den-xanh-long-tai-sao-khong)
+
 **Ăn bưởi giảm nguy cơ mắc bệnh tiểu đường**
 
 Bằng chứng đã được chứng minh rằng ăn bưởi thường xuyên sẽ giúp giảm thiểu nguy cơ mắc bệnh tiểu đường. Những người có nguy cơ cao mắc bệnh tiểu đường đã được các chuyên gia y tế khuyên nên sử dụng bưởi mỗi ngày cho công việc.
