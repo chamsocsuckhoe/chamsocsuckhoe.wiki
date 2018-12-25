@@ -1,4 +1,4 @@
-**Thực hư công dụng chữa tiểu đường của cây dây thìa canh là gì? Hiệu quả thật sự? **
+**Thực hư công dụng chữa tiểu đường của cây dây thìa canh là gì? Hiệu quả thật sự?**
 
 Thời gian gần đây, cây dây thìa canh được nhiều người “truyền tai” nhau về công dụng chữa bệnh tiểu đường và được xem như “thần dược”. Vậy cây dây thìa canh là gì? công dụng của cây dây thìa canh như thế nào? Tìm hiểu ngay.
 
