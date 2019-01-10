@@ -20,7 +20,7 @@ Nhiều người không biết, người mắc bệnh tiểu đường không th
 
 Khi thiếu insulin, cơ thể con người sẽ không thể sử dụng glucose, dẫn đến tăng đường huyết và điều hòa tiết niệu. Những người mắc bệnh tiểu đường thường có lượng đường huyết (glucose) trong máu lớn hơn hoặc bằng 200 mg / dL, hoặc mức nhịn ăn trong máu (sau khi ăn 8 giờ) lớn hơn 126 mg / dL.
 
-**Bệnh tiểu đường ăn bắp được không, có nhiều tin bột không? **
+**Bệnh tiểu đường ăn bắp được không, có nhiều tin bột không?**
 
 Khi tinh bột đi vào cơ thể, nó sẽ trở thành glucose trong máu, làm cho lượng đường trong máu tăng lên. Do đó, bệnh nhân tiểu đường nên cân nhắc sử dụng thực phẩm chứa tinh bột trong chế độ ăn uống hàng ngày. Bệnh nhân nên hạn chế hấp thu tinh bột trong bất kỳ bữa ăn nào bằng cách ăn thực phẩm có chứa tinh bột với các thực phẩm khác.
 
