@@ -56,7 +56,7 @@ Những đồ uống này chứa nhiều caffeine, bạn có thể uống nhiề
 
 Nếu bạn vẫn muốn cơ thể tỉnh táo hơn, hãy chọn đồ uống không đường và đảm bảo bạn không vượt quá 400 mg caffeine mỗi ngày.
 
-**Trái cây**
+**- Trái cây**
 
 Trái cây có sẵn trên thị trường có chứa nhiều đường và carbohydrate. Ví dụ, sinh tố xoài 340ml có tới 58,5g carbohydrate, bằng tổng lượng táo và bánh sandwich kết hợp.
 
@@ -64,13 +64,13 @@ Thay vào đó, bạn có thể thực hiện khéo léo với công thức này
 
 Bây giờ bạn có thể thưởng thức nhiều loại trái cây lắc ngon mà không phải lo lắng về lượng carbohydrate nhiều hơn.
 
-**Nước ngọt có ga hương gừng**
+**- Nước ngọt có ga hương gừng**
 
 Một lon 590ml có thể chứa 60 gram carbohydrate. Bạn vẫn có thể làm thức uống cay nồng này bằng cách:  Bào gừng nhỏ sau đó cho vào một ly nước khoáng, và có thể sử dụng một cách dễ dàng.
 
 <div style="text-align: center;"><img alt="" src="https://i.imgur.com/48MfUTD.jpg" /><br /></div>
 
-**Cà phê Mocha**
+**- Cà phê Mocha**
 
 Mocha là một phiên bản của cà phê Latte với nhiều sô cô la - một sự kết hợp tuyệt vời tạo ra một hương vị ngọt ngào. Tuy nhiên, một cốc mocha có thể chứa tới 300 calo và 40 gram carbohydrate.
 
