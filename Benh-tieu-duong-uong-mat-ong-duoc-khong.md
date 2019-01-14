@@ -1,4 +1,4 @@
-**Bệnh tiểu đường uống mật ong được không? **
+**Bệnh tiểu đường uống mật ong được không?**
 
 Trong một thời gian dài, mật ong đã được đánh giá là một loại thực phẩm rất tốt cho sức khỏe, vì đặc tính kháng khuẩn và oxy hóa cao ... Nhưng nếu không sử dụng đúng cách, mật ong có hại cho cơ thể. Vậy bệnh tiểu đường uống mật ong được không?
 
