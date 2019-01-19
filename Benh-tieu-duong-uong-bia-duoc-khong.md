@@ -2,6 +2,8 @@
 
 Đối với nhiều người, một ly rượu và bia sẽ không gây ra thiệt hại. Tuy nhiên, đối với những người có vấn đề về sức khỏe như bệnh tiểu đường, đồ uống có cồn sẽ làm tăng lượng đường trong máu và gây hại cho sức khỏe của họ. Chúng ta hãy tìm hiểu về tác động của thức uống có cồn với người tiểu đường, cũng như cách sử dụng tốt rượu và đồ uống có cồn khác, đặc biệt là bia. Vậy bệnh tiểu đường uống bia được không, có tốt không, tác động như thế nào trên cơ thể, cùng tìm hiểu ở bài viết sau.
 
+Xem thêm: <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-buoi-duoc-khong-Da-co-loi-giai"><strong>Bệnh tiểu đường ăn bưởi được không? Đã có lời giải/strong></a>
+
 **Rượu, bia và cơ thể**
 
 Đồ uống có cồn như rượu và bia thường được coi là một liều thuốc "an thần" giúp người sử dụng cảm thấy dịu người.... Nhưng khi sử dụng thì mỗi bộ phận của cơ thể bị ảnh hưởng như tê tay, chân nếu đã bị dị ứng. Và các loại thức uống có cồn khi sử dụng sẽ nhanh chóng hấp thu vào ruột non, máu..
@@ -31,6 +33,8 @@ Tiêu thụ bia có thể gây ra lượng đường trong máu thấp. Bởi v�
 Không chỉ ảnh hưởng đến lượng đường trong máu, đối với những người mắc bệnh tiểu đường, biacòn gây ra các tác dụng sau:
 
 Đồ uống có cồn có thể kích thích sự thèm ăn của bạn, khiến bạn ăn nhiều hơn và dẫn đến lượng đường trong máu cao hơn, thường làm cho cơ thể bạn thừa cân.
+
+Tham khảo <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-kieng-gi-thi-moi-tot"><strong>Bệnh tiểu đường ăn kiêng gì thì mới tốt</strong></a>
 
 Bệnh tiểu đường uống bia được không? nên thận trọng.
 
