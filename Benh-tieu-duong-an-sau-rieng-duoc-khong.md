@@ -8,6 +8,8 @@ Sầu riêng từ lâu đã trở thành một món ăn quen thuộc được nh
 
 Thành phần của sầu riêng có rất nhiều calo, trong 100g sầu riêng gurian có 129-181 calo. Do đó, sầu riêng một trái nặng đến 1-1,5 kg và sẽ cung cấp khoảng 1000 calo cho cơ thể.
 
+Xem thêm: <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-buoi-duoc-khong-Da-co-loi-giai"><strong>Bệnh tiểu đường ăn bưởi được không? Đã có lời giải</strong></a>
+
 <div style="text-align: center;"><img alt="" src="https://i.imgur.com/oEc4WMA.jpg" /><br /></div>
 
 Hơn nữa, sầu riêng còn chứa rất nhiều protein, chất béo toàn phần, chất béo bão hòa, 3,1 gram chất xơ, carbohydrate, cholesterol, natri ... Hàm lượng dinh dưỡng rất cao trong sầu riêng. Thịt của sầu riêng mang đủ đường, protein, chất béo và chất xơ. Ngoài ra, sầu riêng còn có vitamin A, axit ascobic, canxi, phốt pho và protein.
@@ -31,6 +33,8 @@ Từ một số nghiên cứu, lợi ích của việc ăn sầu riêng là giú
 - Tránh rượu và thuốc lá.
 
 <div style="text-align: center;"><img alt="" src="https://i.imgur.com/lO7m52p.jpg" /><br /></div>
+
+Tìm hiểu về <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-bap-duoc-khong"><strong>Bệnh tiểu đường ăn bắp được không?</strong></a>
 
 **3. Giải đáp: Bệnh tiểu đường ăn sầu riêng được không?**
 
