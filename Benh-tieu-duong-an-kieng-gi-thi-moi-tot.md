@@ -10,6 +10,8 @@ Bản thân người bệnh tiểu đường - chất lượng cuộc sống cũ
  
 Vậy có lối thoát nào cho người bệnh tiểu đường, có cách gì có thể “sống hòa bình”, ổn định được đường huyết với chi phí điều trị giảm xuống ở mức thấp.
 
+Xem thêm: <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-buoi-duoc-khong-Da-co-loi-giai"><strong>Bệnh tiểu đường ăn bưởi được không? Đã có lời giải</strong></a>
+
 <div style="text-align: center;"><img alt="" src="https://i.imgur.com/F0rnKLw.jpg" /><br /></div>
 
 Trong tất cả các phương pháp thì áp dụng thuốc điều trị và chế độ ăn kiêng phù hợp sẽ làm được điều đó.
@@ -35,6 +37,8 @@ Sau khi đã xác định được lượng thức ăn phù hợp và các nguy�
 <div style="text-align: center;"><img alt="" src="https://i.imgur.com/geGs5Ng.jpg" /><br /></div>
 
 **Hạn chế thức ăn nhiều tinh bột:** bún, miến, phở, cháo, quẩy và cơm trắng thông thường. Thay bằng các loại ngũ cốc ít tinh bột, gạo lứt, gạo mầm…. Việc giảm hàm lượng tinh bột sẽ giảm áp lực chuyển hóa đường ở gan, giảm tải cho cơ quan nội tạng, từ đó giúp các cơ quan này khỏe hơn và phục hồi.
+
+Tìm hiểu về <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-sau-rieng-duoc-khong"><strong>Bệnh tiểu đường ăn sầu riêng được không?</strong></a>
 
 **Không sử dụng các loại thực phẩm có chất béo no ( chất béo bão hòa):** kể tên gồm có thịt mỡ, đồ chiên xào bằng mỡ động vật, thức ăn nhanh, nội tạng động vật, lạp xưởng.... Những loại này chứa rất nhiều cholesterol xấu, vừa ảnh hưởng đến bệnh tiểu đường vừa làm suy giảm tim mạch và gây béo phì.
 
