@@ -8,6 +8,8 @@ Ngoài các chiến dịch khoa học, uống thuốc thường xuyên theo hư�
 
 Ngoài sức nóng, hương vị của dưa hấu rất ngọt. Trong quả này chứa 5% đường:  glucose, serosa, .. nên có thể làm tăng lượng đường trong máu. Người bình thường, do sự phân phối kịp thời của các tuyến insulin, khiến lượng đường trong máu vẫn còn trong đường tiết niệu. Ngược lại, bệnh nhân mắc bệnh tiểu đường tụy kém nên ăn rất nguy hiểm, điều này sẽ khiến bệnh nặng hơn.
 
+Tìm hiểu về <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-buoi-duoc-khong-Da-co-loi-giai"><strong>Bệnh tiểu đường ăn bưởi được không? Đã có lời giải</strong></a>
+
 **Dưa hấu - Một loại trái cây giàu vitamin và khoáng chất**
 
 - Dưa hấu có lượng calo thấp (46 calo mỗi kg mỗi ly).
@@ -37,6 +39,8 @@ Chỉ số đường huyết (GI) là thước đo tốc độ tăng đường h
 - Chỉ số đường huyết trung bình: GI trong khoảng 56 - 59
 
 Đường huyết cao: GI 70
+
+Tham khảo thêm <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-uong-nuoc-dua-duoc-khong"><strong>Bệnh tiểu đường uống nước dừa được không?</strong></a>
 
 **Bệnh nhân tiểu đường có nên ăn dưa hấu?**
 
