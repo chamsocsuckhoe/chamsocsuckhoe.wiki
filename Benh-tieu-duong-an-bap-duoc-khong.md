@@ -10,6 +10,8 @@ Hôm nay chúng tôi sẽ giải đáp thắc mắc về bệnh tiểu đường
 
 Theo Tổ chức Y tế Thế giới WHO sẽ có 330 triệu người mắc bệnh tiểu đường trên toàn thế giới và năm 2025. Đối với những người mắc bệnh tiểu đường, chế độ ăn uống đóng vai trò quan trọng trong việc điều trị bệnh vì lượng đường trong thực phẩm sẽ ảnh hưởng đến chỉ số đường trong máu. 
 
+Tìm hiểu về: <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-buoi-duoc-khong-Da-co-loi-giai"><strong>Bệnh tiểu đường ăn bưởi được không? Đã có lời giải</strong></a>
+
 Và sau những thông tin dưới đây chúng tôi sẽ cung cấp cho bạn một số thông tin về trái bắp, mà được rất nhiều người gửi tới trong thời gian gần đây. Vì đây là một loại quả không khó kiếm, mà còn lại dễ chế biến thành các món ngon nên được rất nhiều người ưa chuộng. Nên mọi người cần tìm hiểu kĩ thông tin ở bài viết dưới đây!
 
 **Bệnh tiểu đường ăn bắp được không?**
@@ -33,6 +35,8 @@ Bệnh tiểu đường ăn bắp được không? Câu trả lời là được
 Bắp / ngô cũng chứa nhiều chất dinh dưỡng tốt cho sức khỏe, thường là sắt, thiamine, vitamin A và vitamin B-6, phốt pho, riboflavin, niacin, axit folic, magiê, mangan và selenium, cung cấp lượng lớn. Nhiều chất xơ được coi là ngũ cốc nguyên hạt tốt cho sức khỏe
 
 Để đảm bảo sức khỏe tốt nhất cho bệnh nhân tiểu đường, bệnh nhân nên ăn bắp cùng với thực phẩm chứa protein hoặc chất béo, hạn chế nếu khi đã ăn bắp thì bữa ăn hôm đó nên biết cách điều tiết lại như ăn nửa chén cơm, hoặc không dùng ngũ cốc. Ngoài việc hạn chế ăn bắp, những người mắc bệnh tiểu đường nên ăn thực phẩm ít đường vì chúng sẽ giúp bệnh nhân dễ kiểm soát lượng đường trong máu hơn. 
+
+Xem thêm: <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Thac-mac-Benh-tieu-duong-an-chuoi-duoc-khong"><strong>Thắc mắc: Bệnh tiểu đường ăn chuối được không?</strong></a>
 
 **Một số ích lợi khác về việc ăn bắp**
 
