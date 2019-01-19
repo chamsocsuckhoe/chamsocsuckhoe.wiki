@@ -4,6 +4,8 @@ Trái cây là thực phẩm vô cùng cần thiết đối với bệnh nhân t
 
 Một lối sống lành mạnh bao gồm chế độ ăn uống, tập thể dục, ngủ đủ giấc và ít căng thẳng đóng vai trò quan trọng trong việc kiểm soát lượng đường trong máu. Một kế hoạch ăn kiêng tốt cho bệnh tiểu đường nên bao gồm thực phẩm ít chất béo, ít calo và một số thực phẩm ngọt.
 
+Xem thêm: <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-buoi-duoc-khong-Da-co-loi-giai"><strong>Bệnh tiểu đường ăn bưởi được không? Đã có lời giải</strong></a>
+
 <div style="text-align: center;"><img alt="" src="https://i.imgur.com/Y6CdNzO.jpg" /><br /></div>
 
 Trái cây nói chung thường có vị ngọt, mọi người thường nghĩ rằng một người mắc bệnh tiểu đường nên tránh ăn chúng. Nhưng có một số tuýp trái cây đặc biệt hiệu quả trong việc quản lý lượng đường trong máu. Giàu vitamin, khoáng chất, chất chống oxy hóa và chất dinh dưỡng thực vật, trái cây là một bổ sung lành mạnh cho bất kỳ chế độ ăn uống.
@@ -33,6 +35,8 @@ Chuối được tiêu hóa và hấp thu chậm, có thể ngăn chặn sự gi
 Dưa hấu chứa rất nhiều đường tùy thuộc vào chế độ ăn uống của bạn có thể ảnh hưởng đến lượng đường trong máu. Chỉ số đường huyết dưới 55, từ 55-69 và trung bình là hơn 70.
 
 Máy đo đường của dưa hấu là 72, vì vậy hãy kết hợp dưa hấu với nhiều tuýp trái cây khác để giảm thiểu nguy cơ tăng đường huyết đột ngột.
+
+Tìm hiểu về <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-uong-bia-duoc-khong"><strong>Bệnh tiểu đường uống bia được không?</strong></a>
 
 **- Táo**
 
