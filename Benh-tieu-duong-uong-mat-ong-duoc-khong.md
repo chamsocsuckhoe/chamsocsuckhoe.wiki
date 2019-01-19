@@ -6,6 +6,8 @@ Theo bảng thành phần thực phẩm Việt Nam (2017): trong 100 gram mật 
 
 Theo các chuyên gia Food.ndtv, thay thế đường bằng mật ong cho bệnh nhân tiểu đường thực sự không có lợi. Do đó, trên thực tế, mật ong không được khuyên dùng cho bệnh nhân tiểu đường. Cả hai loại đều có thể ảnh hưởng đến lượng đường trong máu. Bởi vì mật ong ngọt hơn đường và cát, vì nó không trải qua quá trình phân loại như đường.
 
+Tham khảo <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-buoi-duoc-khong-Da-co-loi-giai"><strong>Bệnh tiểu đường ăn bưởi được không? Đã có lời giải</strong></a>
+
 <div style="text-align: center;"><img alt="" src="https://i.imgur.com/20cWung.jpg" /><br /></div>
 
 Bệnh tiểu đường uống mật ong được không? Mật ong là một trong những thực phẩm lành mạnh và tốt cho sức khỏe nhất, và nó mang lại nhiều lợi ích trong việc điều trị một số bệnh, nhưng đối với những người mắc bệnh tiểu đường, mật ong sẽ mang lại tác dụng như thế nào. có lợi hạy hại? Hãy cùng chúng tôi khám phá bài viết này!
@@ -23,6 +25,8 @@ Bệnh tiểu đường uống mật ong được không? Đối với bệnh ti
 Mật ong có hàm lượng đường rất cao: khoảng 40% fructose, 30% glucose. Đường fructose trong mật ong không có lợi cho việc điều trị bệnh tiểu đường, trong khi nó có thể làm tăng lượng đường trong máu, gây khó khăn cho việc kiểm soát. Do đó, bệnh nhân tiểu đường không nên sử dụng mật ong nhiều.
 
 <div style="text-align: center;"><img alt="" src="https://i.imgur.com/REmMRcC.jpg" /><br /></div>
+
+Xem thêm: <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-hoa-qua-gi-tot-cho-suc-khoe"><strong>Bệnh tiểu đường ăn hoa quả gì tốt cho sức khỏe?</strong></a>
 
 **Những trường hợp nào mà bệnh nhân tiểu đường có thể sử dụng mật ong?**
 
