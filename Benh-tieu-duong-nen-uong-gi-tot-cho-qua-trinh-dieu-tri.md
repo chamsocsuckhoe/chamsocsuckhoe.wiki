@@ -8,7 +8,9 @@ Người bệnh đái tháo đường cần phải lưu ý chọn cho mình nh�
 
 Thức uống này rất giàu canxi, đặc biệt phù hợp với sự phát triển của trẻ. Sữa sô cô la béo cũng sẽ giúp bạn lấy lại năng lượng sau một ngày hoạt động mệt mỏi. Tuy nhiên, sữa hộp sô cô la trên thị trường hiện nay thường chứa rất nhiều đường.
 
-Bạn có thể pha chế đồ uống tại nhà với công thức: Trộn 1% sữa, 3 muỗng canh (khoảng 15 gram) bột ca cao và thêm 2 muỗng canh đường dành cho người tiểu đường. Uống công thức này sẽ giảm 70 calo, 16 gram carbohydrate và 2 gram chất béo so với 240ml sữa bạn mua ngoài trời. 
+Bạn có thể pha chế đồ uống tại nhà với công thức: Trộn 1% sữa, 3 muỗng canh (khoảng 15 gram) bột ca cao và thêm 2 muỗng canh đường dành cho người tiểu đường. Uống công thức này sẽ giảm 70 calo, 16 gram carbohydrate và 2 gram chất béo so với 240ml sữa bạn mua ngoài trời. .
+
+Xem thêm: <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-buoi-duoc-khong-Da-co-loi-giai"><strong>Bệnh tiểu đường ăn bưởi được không? Đã có lời giải</strong></a>
 
 <div style="text-align: center;"><img alt="" src="https://i.imgur.com/rutXtMw.jpg" /><br /></div>
 
@@ -43,6 +45,8 @@ Tốt nhất, hãy chuẩn bị nước chanh trong nhà theo công thức: Tr�
 Sữa ca cao nóng thực sự không tốt cho sức khỏe, chỉ một cốc ca cao nóng với sữa tách béo cũng có thể chứa tới 60 gram carbohydrate.
 
 Để thưởng thức đồ uống này và chỉ hấp thụ một nửa hydrocarbon, vui lòng chuẩn bị theo công thức: 240 ml sữa ít béo, 2 viên sô cô la 70% (khoảng 50 gram), vani 5 ml, một ít quế vào nồi và đun nóng. Bạn có thể thưởng thức sữa ca cao nóng chỉ chứa khoảng 23 gram carbohydrate.
+
+Tham khảo về <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-dua-hau-duoc-khong"><strong>Bệnh tiểu đường ăn dưa hấu được không?</strong></a>
 
 **- Nước táo lên men**
 
