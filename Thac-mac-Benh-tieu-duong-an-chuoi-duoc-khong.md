@@ -4,6 +4,8 @@ Chuối là một loại trái cây ngon, bổ dưỡng và phổ biến. Tuy nh
 
 Chuối có rất nhiều chất chống oxy hóa, bảo vệ cơ thể khỏi các gốc tự do, đây cũng là thực phẩm để tăng magiê, kali, vi chất dinh dưỡng và vitamin B6. Chuối có nhiều tác dụng tốt cho cơ thể như nhuận tràng, tốt cho dạ dày, ổn định huyết áp, giảm nguy cơ đột quỵ, giảm căng thẳng, giảm thiếu máu.
 
+Xem thêm: <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-buoi-duoc-khong-Da-co-loi-giai"><strong>Bệnh tiểu đường ăn bưởi được không? Đã có lời giải</strong></a>
+
 <div style="text-align: center;"><img alt="" src="https://i.imgur.com/VAooOla.jpg" /><br /></div>
 
 Một nghiên cứu thậm chí còn chỉ ra rằng tinh bột trong chuối có thể có lợi cho việc tăng độ nhạy insulin và giảm cân cho những người béo phì mắc bệnh tiểu đường loại 2.
@@ -31,6 +33,8 @@ Một ngày, bệnh nhân tiểu đường nên ăn khoảng 400 gram trái cây
 - Bệnh nhân chỉ nên thêm chuối vào thực đơn 1 đến 2 không nên quá nhiều.
 
 - Không ăn chuối cùng lúc với đồ ngọt hoặc nước ngọt.
+
+Tìm hiểu về <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-nen-uong-gi-tot-cho-qua-trinh-dieu-tri"><strong>Bệnh tiểu đường nên uống gì tốt cho quá trình điều trị</strong></a>
 
 **3. Ăn với một lượng vừa phải**
 
