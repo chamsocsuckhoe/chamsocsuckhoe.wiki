@@ -10,7 +10,9 @@ Bệnh tiểu đường uống nước dừa được không và tác dụng c�
 
 **1. Nước dừa cung cấp lượng vitamin, các khoáng chất cần thiết với cơ thể**
 
-Nước dừa là một nguồn hoàn hảo của chất điện giải, nó rất giàu hai loại muối thiết yếu là kali và natri, cùng với canxi, phốt pho, kẽm, mangan, sắt, đồng và axit amin cơ bản. Nước dừa rất giàu 3 gram chất xơ và 9 gram carbohydrate
+Nước dừa là một nguồn hoàn hảo của chất điện giải, nó rất giàu hai loại muối thiết yếu là kali và natri, cùng với canxi, phốt pho, kẽm, mangan, sắt, đồng và axit amin cơ bản. Nước dừa rất giàu 3 gram chất xơ và 9 gram carbohydrate.
+
+Xem thêm: <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-an-buoi-duoc-khong-Da-co-loi-giai"><strong>Bệnh tiểu đường ăn bưởi được không? Đã có lời giải</strong></a>
 
 **2. Cải thiện hệ tuần hoàn máu**
 
@@ -28,7 +30,9 @@ Nước dừa có khả năng ngăn chặn cơn đói không cần thiết và d
 
 Các nghiên cứu trên động vật cho thấy nước dừa có khả năng hạ đường huyết và cải thiện hoạt động chống oxy hóa. Tuy nhiên, hầu hết nước dừa được bán trong các cửa hàng ngày nay là từ dừa non, không phải từ dừa đã già ( trưởng thành)
 
-Nước dừa, như đã đề cập ở trên có một số lợi ích dinh dưỡng. Nhưng do lượng carbohydrate trong nước dừa, nên nó được kiểm soát để có thể phù hợp với cơ thể hơn
+Nước dừa, như đã đề cập ở trên có một số lợi ích dinh dưỡng. Nhưng do lượng carbohydrate trong nước dừa, nên nó được kiểm soát để có thể phù hợp với cơ thể hơn.
+
+Tìm hiểu thêm: <a href="https://github.com/chamsocsuckhoe/chamsocsuckhoe/wiki/Benh-tieu-duong-uong-mat-ong-duoc-khong"><strong>Bệnh tiểu đường uống mật ong được không?</strong></a>
 
 **Bệnh tiểu đường uống nước dừa được không?**
 
